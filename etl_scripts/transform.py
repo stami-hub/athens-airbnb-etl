@@ -17,6 +17,7 @@ COLUMNS = [
     "number_of_reviews",
     "last_review",
     "review_scores_rating",
+    "review_scores_location",
 ]
 
 
